@@ -32,9 +32,13 @@ function Login({ onSignedIn }: { onSignedIn: (u: User) => void }) {
   async function forgot() {
     if (!email) return setMsg('Escribí tu correo primero.')
     setBusy(true)
-    await backend().auth.requestPasswordReset({ email, redirectTo: `${location.origin}/admin/reset` })
+    const { error } = await backend().auth.requestPasswordReset({ email, redirectTo: `${location.origin}/admin/reset` })
     setBusy(false)
-    setMsg('Si el correo está registrado, te llegará un enlace para crear tu contraseña.')
+    if (error) {
+      console.error('requestPasswordReset', error)
+      return setMsg(`${errorText(error.code)} (${error.code ?? 'error'})`)
+    }
+    setMsg('Si el correo está registrado, te llegará un enlace en unos minutos (revisá también Spam). Solo se envía uno por minuto.')
   }
 
   return (
