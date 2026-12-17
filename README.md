@@ -44,7 +44,8 @@ aws amplifygen3 db query "insert into public.admins (user_id) values ('$id')" --
 ### Dominio antonella.cloud (DNS en Cloudflare)
 
 ```bash
-aws amplifygen3 domain add antonella.cloud --env production
+aws amplifygen3 domain add antonella.cloud -e production --dns-type manual
+aws amplifygen3 domain add www.antonella.cloud -e production --dns-type manual
 ```
 
 La CLI muestra los registros CNAME (verificación del certificado y destino). Se crean en Cloudflare como **DNS only** (nube gris), no proxied.
