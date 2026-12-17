@@ -1,0 +1,167 @@
+{
+  "profile": {
+    "name": "Antonella Dev",
+    "fullName": "Linda Rodríguez Languidey",
+    "role": "Desarrolladora de Software Full-stack",
+    "tagline": "Transformo ideas en productos digitales funcionales, con Python, C++ y la web.",
+    "location": "Santa Cruz de la Sierra, Bolivia",
+    "languages": "Español / Inglés",
+    "specialty": "Full-stack — Python / Django y JavaScript",
+    "avatarUrl": "https://github.com/antonelladev.png",
+    "cvUrl": "",
+    "available": true,
+    "availableText": "Disponible para proyectos y oportunidades"
+  },
+  "about": {
+    "heading": "Transformo ideas en productos digitales funcionales.",
+    "paragraphs": [
+      "Estudio Ingeniería en Sistemas Informáticos y trabajo como Asistente de Proyecto en Kleur Digital, coordinando tareas técnicas y de diseño para clientes reales.",
+      "Python y C++ son los lenguajes con los que más experiencia tengo y en los que he desarrollado la mayor parte de mis proyectos. Además, utilizo HTML, CSS y JavaScript para crear sitios web modernos, responsivos y funcionales."
+    ],
+    "stats": [
+      { "value": "35+", "label": "Repositorios en GitHub" },
+      { "value": "7", "label": "Certificaciones" },
+      { "value": "2", "label": "Idiomas" }
+    ]
+  },
+  "skills": {
+    "groups": [
+      { "name": "Lenguajes", "items": ["Python", "C++", "JavaScript", "TypeScript", "Ruby", "SQL"] },
+      { "name": "Frontend", "items": ["React", "HTML5", "CSS3", "Vite", "Figma"] },
+      { "name": "Backend y datos", "items": ["Django", "Prisma", "MySQL", "MongoDB"] },
+      { "name": "Infraestructura", "items": ["Linux", "Docker", "Shell", "Git", "AWS Amplify"] }
+    ]
+  },
+  "experience": {
+    "items": [
+      {
+        "role": "Asistente de Proyecto",
+        "company": "Kleur Digital",
+        "type": "Jornada parcial · Presencial",
+        "period": "Nov 2025 — Actualidad",
+        "description": "Apoyo en la gestión y ejecución de proyectos digitales, coordinando tareas técnicas y de diseño para clientes, con foco en cumplimiento de plazos y calidad de entrega."
+      }
+    ]
+  },
+  "education": {
+    "items": [
+      {
+        "degree": "Ingeniería en Sistemas Informáticos",
+        "institution": "Universidad del Valle (BO)",
+        "period": "Feb 2026 — Actualidad",
+        "description": "Enfocada en desarrollo de software, automatización de procesos y gestión eficiente de la información."
+      }
+    ]
+  },
+  "projects": {
+    "items": [
+      {
+        "title": "Personal Blog",
+        "category": "Web app",
+        "description": "Blog personal full-stack con editor de publicaciones y base de datos.",
+        "tags": ["TypeScript", "Vite", "Prisma"],
+        "url": "",
+        "repoUrl": "https://github.com/antonelladev/personal-blog",
+        "imageUrl": "",
+        "featured": true
+      },
+      {
+        "title": "Radio Cloud",
+        "category": "Infraestructura",
+        "description": "Servidor de radio en la nube contenerizado y automatizado con scripts.",
+        "tags": ["Docker", "Linux", "Shell"],
+        "url": "",
+        "repoUrl": "https://github.com/antonelladev/radio-cloud",
+        "imageUrl": "",
+        "featured": true
+      },
+      {
+        "title": "Stockly",
+        "category": "Aplicación",
+        "description": "Gestión de inventario y stock para pequeños negocios.",
+        "tags": ["Python", "Django"],
+        "url": "",
+        "repoUrl": "https://github.com/antonelladev/Stockly",
+        "imageUrl": "",
+        "featured": true
+      },
+      {
+        "title": "Unika Web",
+        "category": "Cliente real",
+        "description": "Sitio corporativo para un cliente real, diseñado y maquetado de punta a punta.",
+        "tags": ["WordPress", "Elementor", "CSS"],
+        "url": "",
+        "repoUrl": "https://github.com/antonelladev/unika-web",
+        "imageUrl": "",
+        "featured": true
+      },
+      {
+        "title": "Le Petit Bon Appétit",
+        "category": "Proyecto universitario",
+        "description": "Sitio web para un restaurante, responsivo y con menú interactivo.",
+        "tags": ["HTML", "CSS", "JavaScript"],
+        "url": "",
+        "repoUrl": "https://github.com/antonelladev/le-petit-bon-appetit",
+        "imageUrl": "",
+        "featured": true
+      },
+      {
+        "title": "Virtual Memory File System",
+        "category": "Sistemas",
+        "description": "Simulación de un sistema de archivos con memoria virtual.",
+        "tags": ["C++"],
+        "url": "",
+        "repoUrl": "https://github.com/antonelladev/virtual-memory-file-system",
+        "imageUrl": "",
+        "featured": false
+      },
+      {
+        "title": "Motor de Gravedad 2D",
+        "category": "Simulación",
+        "description": "Motor de física con gravedad y simulación de partículas en 2D.",
+        "tags": ["C++"],
+        "url": "",
+        "repoUrl": "https://github.com/antonelladev/Motor-de-Gravedad-y-Simulaci-n-de-Part-culas-2D",
+        "imageUrl": "",
+        "featured": false
+      },
+      {
+        "title": "Juegos clásicos",
+        "category": "Serie semanal",
+        "description": "Space Invaders, Snake y Pacman reconstruidos para practicar lógica y estructuras de datos.",
+        "tags": ["C++", "Lógica"],
+        "url": "",
+        "repoUrl": "https://github.com/antonelladev?tab=repositories",
+        "imageUrl": "",
+        "featured": false
+      }
+    ]
+  },
+  "certificates": {
+    "items": [
+      { "title": "C++ Essentials", "issuer": "Cisco Networking Academy", "url": "" },
+      { "title": "Introducción a Python", "issuer": "", "url": "" },
+      { "title": "Python", "issuer": "", "url": "" },
+      { "title": "Lógica de Programación", "issuer": "LatinCode", "url": "" },
+      { "title": "Lógica de Programación", "issuer": "Universidad del Valle", "url": "" },
+      { "title": "Programación C/C++ ESP32", "issuer": "", "url": "" },
+      { "title": "Python y Django", "issuer": "", "url": "" }
+    ]
+  },
+  "contact": {
+    "heading": "Construyamos algo juntos.",
+    "text": "Ya sea una idea, una oportunidad laboral o solo para saludar, mi bandeja de entrada está abierta.",
+    "email": "linda@antonella.dev",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/antonelladev" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/linda-rodriguez-languidey" },
+      { "label": "Behance", "url": "https://www.behance.net/antonelladev" },
+      { "label": "Figma", "url": "https://www.figma.com/@antonella_dev" }
+    ]
+  },
+  "seo": {
+    "title": "Antonella Dev · Desarrolladora de Software",
+    "description": "Portafolio de Antonella Dev: desarrolladora full-stack en Python, Django, C++ y JavaScript. Santa Cruz de la Sierra, Bolivia.",
+    "githubUser": "antonelladev"
+  }
+}

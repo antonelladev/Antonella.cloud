@@ -1,0 +1,25 @@
+{
+  "name": "antonella-cloud",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  // React Router: direct visits to /admin etc. serve index.html
+  "spa_fallback": "/index.html",
+  "backend": {
+    "auth": {
+      "appName": "Antonella Dev",
+      // Invite-only: only the owner's account (created from the CLI) can sign in
+      "emailAndPassword": {
+        "enabled": true,
+        "disableSignUp": true,
+        "minPasswordLength": 10
+      }
+    }
+  }
+}
